@@ -1,0 +1,42 @@
+{
+  "scrfd_det_10g": {
+    "file": "det_10g.onnx",
+    "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "bytes": 16923827,
+    "url": "https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip",
+    "zip_member": "det_10g.onnx",
+    "license": "InsightFace model zoo \u2014 non-commercial research use only (demo-approved; NOT for clinic use)",
+    "role": "primary face detector + 5-point landmarks (profile-robust)",
+    "fetched_at": "2026-07-19T03:44:45+00:00"
+  },
+  "yunet_2023mar": {
+    "file": "face_detection_yunet_2023mar.onnx",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "bytes": 232589,
+    "url": "https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+    "zip_member": null,
+    "license": "MIT (opencv_zoo)",
+    "role": "union-partner face detector; sole detector in permissive-license mode",
+    "fetched_at": "2026-07-19T03:44:53+00:00"
+  },
+  "mediapipe_face_landmarker": {
+    "file": "face_landmarker.task",
+    "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+    "bytes": 3758596,
+    "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+    "zip_member": null,
+    "license": "Apache-2.0 (MediaPipe)",
+    "role": "dense landmarks for canthus refinement on frontal/oblique faces",
+    "fetched_at": "2026-07-19T03:44:56+00:00"
+  },
+  "smoke_portrait_frontal": {
+    "file": "smoke_frontal.jpg",
+    "sha256": "744dd848fbb0584229169e01c4944664957c62495fb9e8af514a088ebca43e19",
+    "bytes": 1276121,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg",
+    "zip_member": null,
+    "license": "Public domain (US federal government work)",
+    "role": "non-PHI smoke-test image",
+    "fetched_at": "2026-07-19T03:44:58+00:00"
+  }
+}

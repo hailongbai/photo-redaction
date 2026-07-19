@@ -1,0 +1,8 @@
+# Top-level runtime dependencies for the photo-redaction skill.
+# Compile with: pip-compile --generate-hashes requirements.in
+# (venv: /opt/homebrew/bin/python3.12 -m venv .venv — see CLAUDE.md)
+mediapipe==0.10.35
+onnxruntime==1.27.0
+opencv-contrib-python==4.11.0.86
+pillow==12.3.0
+numpy==2.5.1

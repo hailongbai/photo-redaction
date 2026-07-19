@@ -1,0 +1,18 @@
+# Fetched model binaries — research-licensed weights are NOT redistributed via this repo.
+# Only the sha256-pinned manifest is tracked; run setup_models.py to fetch the weights.
+models/*
+!models/MANIFEST.json
+
+# PHI — patient images, redaction outputs, and eval derivatives must never be committed.
+data/
+output/
+eval/tmp/
+eval/gt/
+eval/datasets/
+
+# Environment & caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+._*
